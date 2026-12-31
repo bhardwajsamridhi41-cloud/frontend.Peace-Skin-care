@@ -1,0 +1,419 @@
+body {
+  background-color: #faf7f2;
+  color: #3d3530;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  gap: 10px;
+  padding: 15px 60px 15px 0px;
+  margin: 30px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+}
+
+.logo img {
+  display: block;
+  height: 100px;
+}
+
+.navbar {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #3d3530;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #b98282;
+}
+
+.header-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.header-icons a {
+  text-decoration: none;
+}
+
+.pressed {
+  transform: scale(0.92);
+  filter: drop-shadow(0 0 8px rgba(185, 130, 130, 0.8));
+}
+
+#menu {
+  display: none;
+  border: none;
+  font-size: 25px;
+  background: transparent;
+}
+
+.products-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px 4px 20px;
+  text-align: center;
+}
+
+.page-title {
+  font-family: "Stardos Stencil", serif;
+  font-size: 42px;
+}
+
+.page-subtitle {
+  font-size: 18px;
+  color: #5d534c;
+}
+
+#Product {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  gap: 90px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.product-item {
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 28px rgba(61, 53, 48, 0.08);
+}
+
+.img-item {
+  width: 100%;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.img-item img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.product-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3d3530;
+  margin-bottom: 8px;
+}
+
+.product-work {
+  font-size: 14px;
+  color: #7a7067;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.product-price {
+  margin-bottom: 15px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #a0958d;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.new-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3d3530;
+}
+
+.product-action {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.cart-btn {
+  flex: 1;
+  background-color: #3d3530;
+  color: #ffffff;
+  border: none;
+  padding: 12px 0;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cart-btn:hover {
+  background-color: #b98282;
+}
+
+.qty-stepper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 30px;
+}
+
+.qty-minus,
+.qty-plus {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background-color: #3d3530;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.qty-count {
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 18px;
+  text-align: center;
+}
+
+.wishlist-btn {
+  width: 42px;
+  height: 42px;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #3d3530;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.wishlist-btn:hover {
+  color: #b98282;
+  border-color: #b98282;
+  background-color: #fff8f8;
+  transform: scale(1.08);
+}
+
+hr,
+.section-divider {
+  all: unset;
+  display: block;
+  width: 80%;
+  max-width: 1160px;
+  border-top: 1.5px solid #c9b9aa;
+  margin: 56px auto;
+}
+
+.best-para {
+  font-size: 18px;
+  color: #5d534c;
+}
+
+.best-Pro {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto;
+  gap: 90px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+main.wishlist-page {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+.peace-footer {
+  background-color: #f7efe5;
+  border-top: 1px solid #dacbbc;
+  padding: 60px 20px 20px 20px;
+  color: #3d3530;
+  margin-top: 60px;
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  font-family: "Stardos Stencil", serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #3d3530;
+}
+
+.footer-bio {
+  font-size: 14px;
+  color: #5d534c;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.footer-heading {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #3d3530;
+  letter-spacing: 0.5px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-socials a {
+  text-decoration: none;
+  color: #5d534c;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-socials a:hover {
+  color: #b98282;
+}
+
+.footer-contact {
+  font-size: 14px;
+  color: #5d534c;
+  margin-bottom: 15px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-divider {
+  border: none;
+  height: 0.5px;
+  background-color: #ddd3c9;
+  max-width: 1200px;
+  margin: 40px auto 20px auto;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #7a7067;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  #Product,
+  .best-Pro {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  #Product,
+  .best-Pro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 750px) {
+  .header {
+    margin: 12px;
+    padding: 10px 16px 10px 8px;
+  }
+
+  #Product,
+  .best-Pro {
+    gap: 18px;
+  }
+
+  .navbar {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 180px;
+    background-color: #fffcf8;
+    border: 1px solid #ddd3c9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(131, 66, 66, 0.15);
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  #menu {
+    display: block;
+    cursor: pointer;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

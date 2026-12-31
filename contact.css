@@ -1,0 +1,332 @@
+body {
+  background-color: #faf7f2;
+  color: #3d3530;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  gap: 10px;
+  padding: 15px 60px 15px 0px;
+  margin: 30px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+}
+
+.logo img {
+  display: block;
+  height: 100px;
+}
+
+.navbar {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #3d3530;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #b98282;
+}
+
+.header-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.header-icons a {
+  text-decoration: none;
+}
+
+.pressed {
+  transform: scale(0.92);
+  filter: drop-shadow(0 0 8px rgba(185, 130, 130, 0.8));
+}
+
+#menu {
+  display: none;
+  border: none;
+  font-size: 25px;
+  background: transparent;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  margin-top: 40px;
+  align-items: start;
+}
+
+.contact-info-card,
+.contact-form-card {
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(61, 53, 48, 0.03);
+}
+
+.contact-card-title {
+  font-family: "Stardos Stencil", serif;
+  font-size: 26px;
+  color: #3d3530;
+  margin-bottom: 15px;
+}
+
+.contact-card-text {
+  font-size: 15px;
+  color: #5d534c;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-item-detail {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  font-size: 20px;
+}
+
+.contact-item-detail h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #3d3530;
+  margin-bottom: 3px;
+}
+
+.contact-item-detail p {
+  font-size: 14px;
+  color: #5d534c;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #3d3530;
+  margin-bottom: 8px;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid #ddd3c9;
+  border-radius: 12px;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #3d3530;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.contact-input:focus {
+  border-color: #b98282;
+}
+
+.contact-textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.contact-submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #3d3530;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+  margin-top: 10px;
+}
+
+.contact-submit-btn:hover {
+  background-color: #b98282;
+  transform: translateY(-2px);
+}
+
+main.wishlist-page {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+.peace-footer {
+  background-color: #f7efe5;
+  border-top: 1px solid #dacbbc;
+  padding: 60px 20px 20px 20px;
+  color: #3d3530;
+  margin-top: 60px;
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  font-family: "Stardos Stencil", serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #3d3530;
+}
+
+.footer-bio {
+  font-size: 14px;
+  color: #5d534c;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.footer-heading {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #3d3530;
+  letter-spacing: 0.5px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-socials a {
+  text-decoration: none;
+  color: #5d534c;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-socials a:hover {
+  color: #b98282;
+}
+
+.footer-contact {
+  font-size: 14px;
+  color: #5d534c;
+  margin-bottom: 15px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-divider {
+  border: none;
+  height: 0.5px;
+  background-color: #ddd3c9;
+  max-width: 1200px;
+  margin: 40px auto 20px auto;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #7a7067;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 750px) {
+  .header {
+    padding: 10px 30px 10px 0px;
+  }
+
+  .navbar {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 180px;
+    background-color: #fffcf8;
+    border: 1px solid #ddd3c9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(131, 66, 66, 0.15);
+
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  #menu {
+    display: block;
+    cursor: pointer;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

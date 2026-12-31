@@ -1,0 +1,696 @@
+body {
+  background-color: #faf7f2;
+  color: #3d3530;
+}
+
+.header {
+  display: flex;
+  gap: 10px;
+  padding: 15px 60px 15px 0px;
+  margin: 30px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+}
+
+.logo img {
+  display: block;
+  height: 100px;
+}
+
+.navbar {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #3d3530;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #b98282;
+}
+
+.header-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.header-icons a {
+  text-decoration: none;
+}
+
+.pressed {
+  transform: scale(0.92);
+  filter: drop-shadow(0 0 8px rgba(185, 130, 130, 0.8));
+}
+
+#menu {
+  display: none;
+  border: none;
+  font-size: 25px;
+  background-color: none;
+}
+
+.first-page {
+  margin: 20px 10px;
+}
+
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.home-text {
+  flex: 1;
+  margin-bottom: 80px;
+}
+
+.bold {
+  font-family: "Stardos Stencil", system-ui, serif;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.2;
+  margin-bottom: 50px;
+}
+
+.home-img {
+  flex: 1;
+  max-width: 680px;
+  height: auto;
+  margin-right: 20px;
+  margin-top: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(61, 53, 48, 0.08);
+}
+
+.first-page-para {
+  font-size: 20px;
+  font-weight: 20;
+}
+
+.colour {
+  color: rgb(214, 168, 52);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.shop-btn {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 14px 32px;
+  margin-top: 5px;
+  background-color: #3d3530;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #b98282;
+}
+
+hr {
+  border: 0;
+  height: 0.5px;
+  background-color: #ddd3c9;
+  margin: 60px auto;
+  width: 80%;
+}
+
+.products-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px 4px 20px;
+  text-align: center;
+}
+
+.page-title {
+  font-family: "Stardos Stencil", serif;
+  font-size: 42px;
+}
+
+.page-subtitle {
+  font-size: 18px;
+  color: #5d534c;
+}
+
+#Product {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 90px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.product-item {
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 28px rgba(61, 53, 48, 0.08);
+}
+
+.img-item {
+  width: 100%;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.img-item img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.product-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3d3530;
+  margin-bottom: 8px;
+}
+
+.product-work {
+  font-size: 14px;
+  color: #7a7067;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.product-price {
+  margin-bottom: 15px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #a0958d;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.new-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3d3530;
+}
+
+.product-action {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.cart-btn {
+  flex: 1;
+  background-color: #3d3530;
+  color: #ffffff;
+  border: none;
+  padding: 12px 0;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cart-btn:hover {
+  background-color: #b98282;
+}
+
+.qty-stepper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 30px;
+}
+
+.qty-minus,
+.qty-plus {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background-color: #3d3530;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.qty-count {
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 18px;
+  text-align: center;
+}
+
+.wishlist-btn {
+  width: 42px;
+  height: 42px;
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #3d3530;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.wishlist-btn:hover {
+  color: #b98282;
+  border-color: #b98282;
+  background-color: #fff8f8;
+  transform: scale(1.08);
+}
+
+.wishlist-btn.active {
+  border-color: #d64550;
+  background-color: #fff2f3;
+}
+
+.best-Pro {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 90px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.upcoming {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  text-align: left;
+}
+
+.img-upcome {
+  flex: 1;
+  max-width: 550px;
+}
+
+.img-upcome img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(61, 53, 48, 0.08);
+  display: block;
+}
+
+.description {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px;
+}
+
+.upcome-title {
+  font-family: "Stardos Stencil", serif;
+  font-size: 32px;
+  color: #3d3530;
+  margin-bottom: 15px;
+}
+
+.upcome-para {
+  font-size: 17px;
+  color: #5d534c;
+  line-height: 1.6;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 90px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.review-block {
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 15px;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.review-block:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(61, 53, 48, 0.08);
+}
+
+.review-stars {
+  color: #d6a834;
+  font-size: 18px;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.review-text {
+  font-size: 15px;
+  color: #5d534c;
+  line-height: 1.6;
+  font-style: italic;
+  flex-grow: 1;
+  margin-bottom: 20px;
+}
+
+.review-space {
+  margin-top: auto;
+}
+
+.review-divider {
+  border: none;
+  height: 0.5px;
+  background-color: #ddd3c9;
+  margin: 15px 0;
+  width: 100%;
+}
+
+.user-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #3d3530;
+  margin-bottom: 4px;
+}
+
+.user-product {
+  font-size: 12px;
+  color: #b98282;
+  font-weight: 500;
+}
+
+.community-card {
+  background-color: #fffcf8;
+  border: 1px solid #ddd3c9;
+  border-radius: 20px;
+  padding: 50px 30px;
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(61, 53, 48, 0.04);
+}
+
+.community-title {
+  font-family: "Stardos Stencil", serif;
+  font-size: 36px;
+  color: #3d3530;
+  margin-bottom: 12px;
+}
+
+.community-para {
+  font-size: 16px;
+  color: #5d534c;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.community-form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto 15px auto;
+}
+
+.community-input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1px solid #ddd3c9;
+  border-radius: 50px;
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #3d3530;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.community-input:focus {
+  border-color: #b98282;
+  outline: none;
+}
+
+.community-btn {
+  padding: 14px 32px;
+  background-color: #3d3530;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.community-btn:hover {
+  background-color: #b98282;
+  transform: translateY(-2px);
+}
+
+.community-note {
+  display: block;
+  font-size: 13px;
+  color: #7a7067;
+  margin-top: 10px;
+}
+
+.peace-footer {
+  background-color: #f7efe5;
+  border-top: 1px solid #dacbbc;
+  padding: 60px 20px 20px 20px;
+  color: #3d3530;
+  margin-top: 60px;
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  font-family: "Stardos Stencil", serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #3d3530;
+}
+
+.footer-bio {
+  font-size: 14px;
+  color: #5d534c;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.footer-heading {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #3d3530;
+  letter-spacing: 0.5px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-socials a {
+  text-decoration: none;
+  color: #5d534c;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-socials a:hover {
+  color: #b98282;
+}
+
+.footer-contact {
+  font-size: 14px;
+  color: #5d534c;
+  margin-bottom: 15px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-divider {
+  border: none;
+  height: 0.5px;
+  background-color: #ddd3c9;
+  max-width: 1200px;
+  margin: 40px auto 20px auto;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #7a7067;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  #Product {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+
+  .best-Pro {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  #Product {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .best-Pro {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 2000px) {
+  .home-img {
+    flex: 1;
+    width: 100%;
+    max-width: 680px;
+    height: auto;
+    margin-top: 30px;
+    margin-left: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(61, 53, 48, 0.08);
+  }
+}
+
+@media (max-width: 750px) {
+  .header {
+    padding: 10px 30px 10px 0px;
+  }
+
+  .navbar {
+    display: none;
+
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 180px;
+    background-color: #fffcf8;
+    border: 1px solid #ddd3c9;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(131, 66, 66, 0.15);
+
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  #menu {
+    display: block;
+    cursor: pointer;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .home {
+    flex-direction: column;
+  }
+
+  .upcoming {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .community-form {
+    flex-direction: column;
+  }
+
+  .community-btn {
+    width: 100%;
+  }
+
+  .community-title {
+    font-size: 28px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

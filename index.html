@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PEACE Skincare</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat&family=Stardos+Stencil:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./images/logo.png" alt="a girl applying serum peachfully" />
+      </div>
+
+      <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="./products/index-product.html">Shop</a>
+        <a href="./about/about.html">About</a>
+        <a href="./contact/contact.html">Contact</a>
+      </nav>
+
+      <div class="header-icons">
+        <a href="./Wishlist/index-wishlist.html">❤️</a>
+        <a href="./Cart/index-cart.html">🛒</a>
+      </div>
+
+      <button id="menu" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <div id="HOME" class="first-page">
+      <div class="home">
+        <div class="home-text">
+          <p class="bold">
+            Let Your <span class="colour">SKIN</span> Breathe !
+          </p>
+          <p class="first-page-para">
+            Let your skin breathe naturally with our gentle, nourishing formulas
+            designed to cleanse, hydrate, and restore
+          </p>
+          <a href="#products" class="shop-btn">Shop Collection</a>
+        </div>
+        <img class="home-img" src="./images/home.image.png" />
+      </div>
+    </div>
+
+    <hr />
+
+    <main class="products-page" id="products">
+      <h1 class="page-title">Our Products</h1>
+      <p class="page-subtitle">
+        Explore our complete range of gentle skincare formulas.
+      </p>
+
+      <div id="Product">
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/cleansing-oil.png" alt="Cleansing oil" />
+          </div>
+          <div>
+            <h3 class="product-title">Cleansing Oil</h3>
+            <p class="product-work">
+              Melts makeup effortlessly, leaving skin soft.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹449</span>
+            <span class="new-price">₹300</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="cleansingoil">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="cleansingoil"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/acne-treatment.png" alt="acne treatment" />
+          </div>
+          <div>
+            <h3 class="product-title">Acne Treatment</h3>
+            <p class="product-work">
+              Targets breakouts gently without over-drying skin.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹549</span>
+            <span class="new-price">₹400</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="acnetreatment">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="acnetreatment"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/Clay-cream.png" alt="Clay cream" />
+          </div>
+          <div>
+            <h3 class="product-title">Clay Cream</h3>
+            <p class="product-work">
+              Draws out impurities for clear, balanced skin.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹599</span>
+            <span class="new-price">₹449</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="Claycream">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="Claycream"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/makeup-removal.png" alt="makeup removal" />
+          </div>
+          <div>
+            <h3 class="product-title">Makeup Removal</h3>
+            <p class="product-work">Lifts stubborn makeup with zero residue.</p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹399</span>
+            <span class="new-price">₹300</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="makeupremoval">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="makeupremoval"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/cleanser.png" alt="Cleanser" />
+          </div>
+          <div>
+            <h3 class="product-title">Gentle Cleanser</h3>
+            <p class="product-work">
+              Cleanses impurities without drying your skin.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹599</span>
+            <span class="new-price">₹499</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="cleanser">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="cleanser"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/serum.jpg" alt="Serum" />
+          </div>
+          <div>
+            <h3 class="product-title">Glow Face Serum</h3>
+            <p class="product-work">
+              Deeply hydrates and restores skin natural shine.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹1,299</span>
+            <span class="new-price">₹999</span>
+          </div>
+          <div class="product-action">
+            <button class="cart-btn" id="serum">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="serum"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/moisturizer.png" alt="Moisturizer" />
+          </div>
+          <div>
+            <h3 class="product-title">Hydra-Surge Cream</h3>
+            <p class="product-work">
+              Locks in 24-hour moisture for a plush, dewy finish.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹999</span>
+            <span class="new-price">₹799</span>
+          </div>
+          <div class="product-action">
+            <button class="cart-btn" id="moisturizer">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="moisturizer"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/spf.png" alt="SPF" />
+          </div>
+          <div>
+            <h3 class="product-title">Invisible Shield SPF 50</h3>
+            <p class="product-work">
+              Broad-spectrum UV protection with zero white cast or greasy feel.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹1,099</span>
+            <span class="new-price">₹899</span>
+          </div>
+          <div class="product-action">
+            <button class="cart-btn" id="spf">Add to Cart</button>
+            <button class="wishlist-btn" title="Add to Wishlist" data-id="spf">
+              ♡
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <hr />
+
+    <div class="products-page">
+      <h1 class="page-title">Best Sellers</h1>
+      <p class="page-subtitle">Fan favorites for soft and healthy skin.</p>
+
+      <div class="best-Pro">
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/face-scrub.png" alt="face scrub" />
+          </div>
+          <div>
+            <h3 class="product-title">Face Scrub</h3>
+            <p class="product-work">Buffs away dullness for smooth skin.</p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹699</span>
+            <span class="new-price">₹499</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="facescrub">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="facescrub"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/face-mask.png" alt="face mask" />
+          </div>
+          <div>
+            <h3 class="product-title">Face Mask</h3>
+            <p class="product-work">
+              Calms redness, clears blemishes, and boosts glow.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹399</span>
+            <span class="new-price">₹299</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="facemask">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="facemask"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/toner.png" alt="Toner" />
+          </div>
+          <div>
+            <h3 class="product-title">Rosewater Balance Toner</h3>
+            <p class="product-work">
+              Restores pH balance and readies skin for deep hydration.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹699</span>
+            <span class="new-price">₹599</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="toner">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="toner"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/eye-cream.png" alt="eye cream" />
+          </div>
+          <div>
+            <h3 class="product-title">Eye Cream</h3>
+            <p class="product-work">Buffs away dullness for smooth skin.</p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹799</span>
+            <span class="new-price">₹649</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="eyecream">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="eyecream"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/lipcare.png" alt="lip care " />
+          </div>
+          <div>
+            <h3 class="product-title">Dewy Moisture Lip Balm</h3>
+            <p class="product-work">
+              Deeply nourishes chapped lips for a soft, pillowy shine.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹499</span>
+            <span class="new-price">₹349</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="lipbalm">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="lipbalm"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+
+        <div class="product-item">
+          <div class="img-item">
+            <img src="./Images/face-mist.png" alt="face mist" />
+          </div>
+          <div>
+            <h3 class="product-title">Face Mist</h3>
+            <p class="product-work">
+              Refreshes, hydrates, and calms skin anytime.
+            </p>
+          </div>
+          <div class="product-price">
+            <span class="old-price">₹249</span>
+            <span class="new-price">₹190</span>
+          </div>
+
+          <div class="product-action">
+            <button class="cart-btn" id="facemist">Add to Cart</button>
+            <button
+              class="wishlist-btn"
+              title="Add to Wishlist"
+              data-id="facemist"
+            >
+              ♡
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <div class="products-page">
+      <h1 class="page-title">Upcoming Products</h1>
+      <p class="page-subtitle">
+        Next-generation skincare, arriving soon to nourish your skin.
+      </p>
+
+      <div class="upcoming">
+        <div class="img-upcome">
+          <img
+            src="./Images/upcoming.png"
+            alt="Upcoming Products"
+            loading="lazy"
+          />
+        </div>
+        <div class="description">
+          <h1 class="upcome-title">Crafted for What’s Next</h1>
+          <p class="upcome-para">
+            We are continually innovating to bring you pure, gentle formulas
+            designed to transform your daily skincare ritual. From deeply
+            hydrating treatments to soothing everyday essentials, our upcoming
+            collection is thoughtfully created to nourish, protect, and let your
+            skin breathe naturally.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <div class="products-page">
+      <h1 class="page-title">Loved by You</h1>
+      <p class="page-subtitle">
+        Real results and honest stories from our community.
+      </p>
+
+      <div class="review-grid">
+        <div class="review-block">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "This Gentle Cleanser has been a lifesaver for my sensitive skin. It
+            leaves my face feeling thoroughly clean without any tightness or
+            irritation."
+          </p>
+
+          <div class="review-space">
+            <hr class="review-divider" />
+            <h4 class="user-name">Ananya Sharma</h4>
+            <span class="user-product">Sensitive Skin • Gentle Cleanser</span>
+          </div>
+        </div>
+
+        <div class="review-block">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "I've been using the Glow Face Serum for two weeks, and the
+            difference is incredible! My skin looks noticeably hydrated and has
+            a natural, healthy glow."
+          </p>
+
+          <div class="review-space">
+            <hr class="review-divider" />
+            <h4 class="user-name">Priya Malhotra</h4>
+            <span class="user-product">Combination Skin • Face Serum</span>
+          </div>
+        </div>
+
+        <div class="review-block">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "The Invisible Shield SPF 50 is hands down the best sunscreen I've
+            ever tried. Zero white cast, non-sticky, and blends seamlessly under
+            makeup."
+          </p>
+
+          <div class="review-space">
+            <hr class="review-divider" />
+            <h4 class="user-name">Rohan Kapoor</h4>
+            <span class="user-product"
+              >Oily Skin • Invisible Shield SPF 50</span
+            >
+          </div>
+        </div>
+
+        <div class="review-block">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">
+            "The Face Mask calms redness and clears out congestion without
+            drying my skin. After rinsing, my face feels noticeably fresher and
+            more balanced."
+          </p>
+
+          <div class="review-space">
+            <hr class="review-divider" />
+            <h4 class="user-name">Kavya Joshi</h4>
+            <span class="user-product">Normal Skin • Face Mask</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <div class="products-page">
+      <div class="community-card">
+        <h2 class="community-title">Join Our Peaceful Community</h2>
+        <p class="community-para">
+          Subscribe to get exclusive early access to new product launches,
+          skincare tips, and 10% off your first order.
+        </p>
+
+        <form
+          class="community-form"
+          onsubmit="
+            event.preventDefault();
+            alert('Welcome to the PEACE community!');
+          "
+        >
+          <input
+            type="email"
+            class="community-input"
+            placeholder="Enter your email address..."
+            required
+          />
+          <button type="submit" class="community-btn">Subscribe</button>
+        </form>
+
+        <span class="community-note"
+          >No spam, just soft skin tips & special perks. Unsubscribe
+          anytime.</span
+        >
+      </div>
+    </div>
+
+    <footer class="peace-footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3 class="footer-brand">PEACE Skincare</h3>
+          <p class="footer-bio">
+            Pure, gentle, and nourishing formulas designed to help you love your
+            natural skin every single day.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#HOME">Home</a></li>
+            <li><a href="./products/index-product.html">Shop All</a></li>
+            <li><a href="./contact/contact.html">Contact Us</a></li>
+            <li><a href="./about/about.html">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Get in Touch</h4>
+          <p class="footer-contact">support@peaceskincare.com</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Pinterest">Pinterest</a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+      <div class="footer-bottom">
+        <p>&copy; 2026 PEACE Skincare. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./products-data.js"></script>
+    <script src="./index.js" charset="UTF-8"></script>
+  </body>
+</html>
