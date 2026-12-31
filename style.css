@@ -3,6 +3,10 @@ body {
   color: #3d3530;
 }
 
+:root {
+  color-scheme: light;
+}
+
 .header {
   display: flex;
   gap: 10px;
