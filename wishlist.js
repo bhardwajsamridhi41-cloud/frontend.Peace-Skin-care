@@ -19,7 +19,6 @@ function saveCart(cart) {
 
 function normalizeImgPath(img) {
   if (!img) return "";
-  if (img.startsWith("./")) return "../" + img.slice(2);
   return img;
 }
 
