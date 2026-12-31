@@ -3,6 +3,10 @@ body {
   color: #3d3530;
 }
 
+:root {
+  color-scheme: light;
+}
+
 *,
 *::before,
 *::after {
